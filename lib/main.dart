@@ -1,6 +1,7 @@
 import 'package:app_maps/blocs/gps/gps_bloc.dart';
+import 'package:app_maps/blocs/location/location_bloc.dart';
+import 'package:app_maps/blocs/map/map_bloc.dart';
 import 'package:app_maps/config/routes/app_pages.dart';
-import 'package:app_maps/config/routes/app_routes.dart';
 import 'package:app_maps/config/theme/app_theme.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
@@ -9,7 +10,11 @@ import 'package:get/get_navigation/src/root/get_material_app.dart';
 void main() {
   runApp(
     MultiBlocProvider(
-      providers: [BlocProvider(create: (context) => GpsBloc())],
+      providers: [
+        BlocProvider(create: (context) => GpsBloc()),
+        BlocProvider(create: (context) => LocationBloc()),
+        BlocProvider(create: (context) => MapBloc()),
+      ],
       child: MyApp(),
     ),
   );

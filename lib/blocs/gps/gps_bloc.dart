@@ -30,7 +30,7 @@ class GpsBloc extends Bloc<GpsEvent, GpsState> {
       _checkGPSStatus(),
       _isPermissionGranted(),
     ]);
-    LocationPermission permission;
+    // LocationPermission permission;
 
     add(
       GpsandPermissionEvent(

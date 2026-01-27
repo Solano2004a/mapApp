@@ -1,7 +1,7 @@
 import 'package:app_maps/config/routes/app_routes.dart';
-import 'package:app_maps/screens/gps_access_screen.dart';
-import 'package:app_maps/screens/loading_screen.dart';
-import 'package:app_maps/screens/map_screen.dart';
+import 'package:app_maps/presentation/screens/gps_access_screen.dart';
+import 'package:app_maps/presentation/screens/loading_screen.dart';
+import 'package:app_maps/presentation/screens/map_screen.dart';
 import 'package:get/get_navigation/src/routes/get_route.dart';
 
 class AppPages {

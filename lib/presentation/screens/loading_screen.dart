@@ -1,6 +1,6 @@
 import 'package:app_maps/blocs/gps/gps_bloc.dart';
-import 'package:app_maps/screens/gps_access_screen.dart';
-import 'package:app_maps/screens/map_screen.dart';
+import 'package:app_maps/presentation/screens/gps_access_screen.dart';
+import 'package:app_maps/presentation/screens/map_screen.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 

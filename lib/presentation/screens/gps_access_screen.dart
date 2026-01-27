@@ -41,7 +41,7 @@ class _GpsAccessButton extends StatelessWidget {
           Text("Gps access is required"),
           MaterialButton(
             onPressed: () {
-              final requestGpsAccess = GpsBloc();
+              final requestGpsAccess = BlocProvider.of<GpsBloc>(context);
               requestGpsAccess.askGpsLocation();
             },
             color: Colors.black,
